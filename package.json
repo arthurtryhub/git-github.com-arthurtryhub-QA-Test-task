@@ -1,0 +1,11 @@
+{
+  "name": "qa-test-task",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "cypress run",
+    "open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^15.14.1"
+  }
+}
